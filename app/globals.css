@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a1424;
+  --foreground: #0f172a;
 }
 
 @theme inline {
@@ -12,15 +12,73 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
 }
 
 body {
+  min-height: 100vh;
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.acellus-grid-dot-background {
+  background-color: #0a1424;
+  background-image:
+    radial-gradient(circle at 50% 48%, rgba(30, 144, 255, 0.13) 0, rgba(0, 102, 204, 0.06) 20%, transparent 48%),
+    linear-gradient(rgba(30, 41, 59, 0.34) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 41, 59, 0.34) 1px, transparent 1px),
+    radial-gradient(circle at 1px 1px, rgba(100, 126, 160, 0.28) 1px, transparent 1.2px),
+    linear-gradient(145deg, #0a1424 0%, #0d1b2a 52%, #10233a 100%);
+  background-position: center, center, center, center, center;
+  background-size: auto, 48px 48px, 48px 48px, 48px 48px, auto;
+}
+
+.acellus-grid-dot-background::before,
+.acellus-grid-dot-background::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(72px);
+}
+
+.acellus-grid-dot-background::before {
+  width: min(62vw, 820px);
+  height: min(62vw, 820px);
+  top: 50%;
+  left: 50%;
+  background: rgba(0, 102, 204, 0.19);
+  transform: translate(-50%, -50%);
+}
+
+.acellus-grid-dot-background::after {
+  width: min(42vw, 540px);
+  height: min(42vw, 540px);
+  top: 38%;
+  left: 57%;
+  background: rgba(30, 144, 255, 0.14);
+  transform: translate(-50%, -50%);
+}
+
+@media (max-width: 640px) {
+  .acellus-grid-dot-background {
+    background-size: auto, 36px 36px, 36px 36px, 36px 36px, auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }
