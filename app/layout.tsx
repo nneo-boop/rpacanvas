@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Acellus | Student Sign-In",
+  title: "RPA | Student Sign-In",
   description: "Sign in to continue to your learning dashboard.",
 };
 

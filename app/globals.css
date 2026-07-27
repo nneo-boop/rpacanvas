@@ -28,7 +28,7 @@ body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
-.acellus-grid-dot-background {
+.rpa-grid-dot-background {
   background-color: #0a1424;
   background-image:
     radial-gradient(circle at 50% 48%, rgba(30, 144, 255, 0.13) 0, rgba(0, 102, 204, 0.06) 20%, transparent 48%),
@@ -40,8 +40,8 @@ body {
   background-size: auto, 48px 48px, 48px 48px, 48px 48px, auto;
 }
 
-.acellus-grid-dot-background::before,
-.acellus-grid-dot-background::after {
+.rpa-grid-dot-background::before,
+.rpa-grid-dot-background::after {
   content: "";
   pointer-events: none;
   position: absolute;
@@ -49,7 +49,7 @@ body {
   filter: blur(72px);
 }
 
-.acellus-grid-dot-background::before {
+.rpa-grid-dot-background::before {
   width: min(62vw, 820px);
   height: min(62vw, 820px);
   top: 50%;
@@ -58,7 +58,7 @@ body {
   transform: translate(-50%, -50%);
 }
 
-.acellus-grid-dot-background::after {
+.rpa-grid-dot-background::after {
   width: min(42vw, 540px);
   height: min(42vw, 540px);
   top: 38%;
@@ -68,7 +68,7 @@ body {
 }
 
 @media (max-width: 640px) {
-  .acellus-grid-dot-background {
+  .rpa-grid-dot-background {
     background-size: auto, 36px 36px, 36px 36px, 36px 36px, auto;
   }
 }

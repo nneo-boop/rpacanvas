@@ -50,7 +50,7 @@ export default function Home() {
   }
 
   return (
-    <main className="acellus-grid-dot-background relative isolate flex min-h-screen items-center justify-center overflow-hidden px-5 py-10 font-sans sm:px-8">
+    <main className="rpa-grid-dot-background relative isolate flex min-h-screen items-center justify-center overflow-hidden px-5 py-10 font-sans sm:px-8">
       <section aria-labelledby="sign-in-title" className="relative z-10 w-full max-w-[472px]">
         <header className="mb-6 text-center">
           <Image
@@ -71,10 +71,10 @@ export default function Home() {
 
           <form className="space-y-5" onSubmit={handleSubmit}>
             <div className="space-y-2">
-              <label className="block text-sm font-medium text-slate-700" htmlFor="acellus-id">RPA ID</label>
+              <label className="block text-sm font-medium text-slate-700" htmlFor="rpa-id">RPA ID</label>
               <div className="group relative">
                 <span className="pointer-events-none absolute inset-y-0 left-0 flex w-12 items-center justify-center text-slate-400 transition-colors group-focus-within:text-[#2563eb]"><UserIcon /></span>
-                <input autoComplete="username" className="h-13 w-full rounded-xl border border-slate-200 bg-white pl-12 pr-4 text-[15px] text-slate-900 outline-none transition duration-200 placeholder:text-slate-400 hover:border-slate-300 focus:border-[#2563eb] focus:ring-4 focus:ring-blue-100" id="acellus-id" name="acellusId" placeholder="Enter your RPA ID" required type="text" />
+                <input autoComplete="username" className="h-13 w-full rounded-xl border border-slate-200 bg-white pl-12 pr-4 text-[15px] text-slate-900 outline-none transition duration-200 placeholder:text-slate-400 hover:border-slate-300 focus:border-[#2563eb] focus:ring-4 focus:ring-blue-100" id="rpa-id" name="rpaId" placeholder="Enter your RPA ID" required type="text" />
               </div>
             </div>
 
